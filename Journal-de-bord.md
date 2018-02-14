@@ -5,3 +5,5 @@ En nous inspirant du jeu [Thomas was alone](http://store.steampowered.com/app/22
 - Développement en Java
 - Utilisation de la librairie Slick2d
 - Gestion des dépendances par Maven.
+### Composition du groupe :
+Voir article [groupe](https://github.com/pasterp/kangourou/wiki/Groupe)
