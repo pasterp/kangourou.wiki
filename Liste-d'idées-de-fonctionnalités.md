@@ -9,3 +9,11 @@ Fonctionnalités qu'on verrait bien implémentés dans le futur:
 - de la blockchain
 - double saut
 - wall jump
+- plateformes temporaires (qui se detruisent apres avoir sauté dessus une fois
+- bouton reset (suicide)
+- compteur de mort
+- systeme de points
+- plateformes semi solides (on peut passer dans un sens mais pas dans l'autre
+- plateformes qui ralentissent
+- plateformes semi permanentes (apparaissent et réapparaissent)
+- 
