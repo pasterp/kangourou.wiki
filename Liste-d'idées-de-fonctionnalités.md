@@ -7,3 +7,5 @@ Fonctionnalités qu'on verrait bien implémentés dans le futur:
 - perso plus petit
 - perso qui vole comme un flappy bird s'il touches les murs eh bien il meure.
 - de la blockchain
+- double saut
+- wall jump
